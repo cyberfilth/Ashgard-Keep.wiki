@@ -11,14 +11,14 @@ Keys
 **S** -  Down  
 **D** - Right
 
-**Q** - Diagonal Up & Left
-**E** -  Diagonal Up & Right
-**Z** -  Diagonal Down & Left
-**C** -  Diagonal Down & Right
+**Q** - Diagonal Up & Left  
+**E** -  Diagonal Up & Right  
+**Z** -  Diagonal Down & Left  
+**C** -  Diagonal Down & Right  
 
-**X** - Wait a turn without moving
-**R** - Drop an item (opens inventory screen)
-**T** - Throw an item (opens inventory screen)
+**X** - Wait a turn without moving  
+**R** - Drop an item (opens inventory screen)  
+**T** - Throw an item (opens inventory screen)  
 
 Mouse
 -----
