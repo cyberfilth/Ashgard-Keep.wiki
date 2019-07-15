@@ -6,9 +6,9 @@ Ashgard Keep is played with a combination of keyboard and mouse.
 Keys
 ----
 
-**W** - Up
-**A** - Left
-**S** -  Down
+**W** - Up  
+**A** - Left  
+**S** -  Down  
 **D** - Right
 
 **Q** - Diagonal Up & Left
