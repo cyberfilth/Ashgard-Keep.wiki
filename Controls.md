@@ -25,4 +25,4 @@ Mouse
 
 Hovering your mouse over an object on the map will display a short text description of that object.
 Clicking on an inventory slot will equip / unequip a weapon or suit of armour.
-Clkicking on a potion, scroll or some other items will USE that item.
+Clicking on a potion, scroll or some other items will USE that item.
